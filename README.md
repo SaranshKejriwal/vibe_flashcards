@@ -1,52 +1,27 @@
-# Vibe Flashcards
+# VibeFlashcards
 
-This project is an interactive flashcard application built with the latest version of Angular. It's designed to be a modern, performant, and visually appealing study tool.
+This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 18.2.21.
 
-## Getting Started
+## Development server
 
-1. **Install Dependencies:**
-   ```bash
-   npm install
-   ```
+Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
 
-2. **Run the Development Server:**
-   ```bash
-   npm start
-   ```
-   Navigate to `http://localhost:4200/`. The app will automatically reload if you change any of the source files.
+## Code scaffolding
+
+Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
 
 ## Build
 
-Run `npm run build` to build the project. The build artifacts will be stored in the `dist/` directory.
+Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
 
-## Running Tests
+## Running unit tests
 
-Run `npm run test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
 
----
+## Running end-to-end tests
 
-## File Structure & Purpose
+Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
 
-Here is an overview of the important files and directories in this project:
+## Further help
 
-- **`src/`**: This directory contains the core source code of the application.
-  - **`app/`**: Contains all the Angular components, services, and application logic.
-    - `app.component.ts`: The root component of the application.
-    - `app.config.ts`: Main configuration for the application, including routing and providers.
-    - `app.routes.ts`: Defines the application's routes.
-  - **`assets/`**: Stores static assets like images, icons, and fonts.
-  - **`index.html`**: The main HTML file that is served to the user. Angular injects the application into this file.
-  - **`main.ts`**: The main entry point for the application. It bootstraps the `AppComponent`.
-  - **`styles.css`**: Global stylesheet for the application.
-
-- **`angular.json`**: The configuration file for the Angular CLI. It defines project settings, build configurations, and more.
-
-- **`blueprint.md`**: A living document that outlines the project's features, design, and development plan. It is updated with each new set of changes.
-
-- **`package.json`**: Lists all the project's dependencies and defines the scripts for running, testing, and building the application.
-
-- **`tailwind.config.js`**: Configuration file for the Tailwind CSS framework, used for styling the application.
-
-- **`tsconfig.json`**: The base TypeScript configuration for the project.
-  - **`tsconfig.app.json`**: TypeScript configuration specifically for the application code.
-  - **`tsconfig.spec.json`**: TypeScript configuration for the tests.
+To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
